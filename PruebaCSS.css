@@ -1,0 +1,57 @@
+#titulo{
+  padding:20px 20px 20px 30px;
+  font-family: Climate Crisis;
+}
+#indice{
+  background: #000;
+  width:100%;
+  display:flex;
+  justify-content: center;
+  gap:50px;
+  overflow: hidden;
+}
+#Menu{
+  box-sizing: border-box;
+  background: rgb(7, 131, 177);
+  border-width:5px;
+  border-style:solid;
+  border-color:white;
+  border-radius:10px;
+  width:30%;
+  text-align: center;
+  margin:0 auto;
+  height: 300px;
+  gap:50px;
+}
+.indice_texto{
+  color: #fff;
+  transition:0.3s;
+  font-size:1rem;
+}
+.indice_texto:hover{
+  font-size: 1.2rem;
+}
+a{
+  text-decoration: none;
+  font-family: Prompt;
+  font-weight: 10px;
+}
+body{
+  background: rgb(0,155,200);
+  margin:0px;
+}
+#titulo::selection{
+  background: #000;
+  color: #fff
+}
+p{
+  font-family: Prompt;
+  font-weight: 5px;
+  font-size:1.2rem;
+  margin-left:30px;
+  margin-right:15px;
+}
+p::selection{
+  background: #000;
+  color: #fff
+}
