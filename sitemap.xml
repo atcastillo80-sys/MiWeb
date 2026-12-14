@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/index.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/Scratch.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/Inicios%20en%20godot.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/Robotica.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/HTML.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://adan-mi-carrera-en-el-desarrollo.vercel.app/Godot.html</loc>
+       <lastmod>2026-12-14T18:30:25+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
